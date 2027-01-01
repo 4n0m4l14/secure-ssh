@@ -9,6 +9,8 @@ Herramienta en Bash para **auditoría de seguridad en solo lectura** y **hardeni
 
 Combina una **evaluación automática con puntuación (0–100)** sobre SSH, firewall, exposición de red, prevención de intrusiones, parches automáticos, `sysctl` y permisos críticos, con un **asistente de bastionado con validación `sshd -t` y rollback automático**.
 
+![secure-ssh audit demo](assets/demo.svg)
+
 ---
 
 ## Características principales
